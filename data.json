@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "app": "SIM-TU SMP Negeri 1 Kragan",
+  "updatedAt": null,
+  "settings": {
+    "alamat": "Jl. Raya Kragan - Rembang, Kec. Kragan, Kab. Rembang, Jawa Tengah 59273",
+    "kepsekNama": "",
+    "kepsekNip": "",
+    "ktuNama": "",
+    "ktuNip": "",
+    "driveUrl": "https://drive.google.com/drive/my-drive"
+  },
+  "suratMasuk": [],
+  "suratKeluar": [],
+  "sppd": []
+}
